@@ -1,0 +1,8 @@
+langchain-openai
+langchain
+langchain-community
+openai
+pandas
+openpyxl
+python-dotenv
+email-validator
